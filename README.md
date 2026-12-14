@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [mcc-embedded/pic-uart](https://github.com/mcc-embedded/pic-uart). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # PIC16F877A UART
 
 Simple UART communication driver for the **Microchip PIC16F877A**, written in C using **mikroC PRO for PIC**.
